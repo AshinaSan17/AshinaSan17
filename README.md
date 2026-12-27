@@ -1,11 +1,10 @@
-![Jonathan L · Statistics and Economics · Toronto · Available May through August 2027](assets/season.svg)
+![Jonathan L · Statistics and Economics · Toronto · Available May through August 2027](assets/summer.svg)
 
 I study statistics and economics. I’m looking for a four-month internship in Toronto from May through August 2027, with a focus on business analysis, operations or client service.
 
 ## [Product design](https://ashinasan17.github.io/AshinaSan17/)
 
-<a href="https://ashinasan17.github.io/AshinaSan17/ancs/"><img width="49%" src="docs/media/lake.webp" alt="ANCS · Adjust the light in an illustrated landscape"></a>
-<a href="https://ashinasan17.github.io/AshinaSan17/parallax/"><img width="49%" src="assets/parallax.svg" alt="PARALLAX · Reschedule a photo walk"></a>
+<a href="https://ashinasan17.github.io/AshinaSan17/ancs/"><img width="50%" src="docs/media/lake.webp" alt="ANCS · Adjust the light in an illustrated landscape"></a><a href="https://ashinasan17.github.io/AshinaSan17/parallax/"><img width="50%" src="assets/horizon.svg" alt="PARALLAX · Reschedule a photo walk"></a>
 
 **[ANCS](https://ashinasan17.github.io/AshinaSan17/ancs/)** · A photography workflow for selecting, adjusting and exporting images. Try changing the light in a mountain landscape.
 
