@@ -1,4 +1,4 @@
-![Jonathan L · Statistics and Economics · Toronto · Available May through August 2027](assets/summer.svg)
+![AIHARA · Jonathan L · Statistics and Economics · Toronto · Available May through August 2027](assets/availability.svg)
 
 I study statistics and economics. I’m looking for a four-month internship in Toronto from May through August 2027, with a focus on business analysis, operations or client service.
 

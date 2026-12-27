@@ -1,34 +1,41 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en" data-page="ancs" data-look="obsidian"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#101010">
+<meta name="theme-color" content="#101010">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>ANCS · Jonathan L</title>
 <meta name="description" content="ANCS by Jonathan L. A photography workflow from selection through local export.">
 <meta name="author" content="Jonathan L">
-<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../folio.css">
-<script defer src="../interaction.js"></script>
+<link rel="icon" href="../media/mark.svg?v=2" type="image/svg+xml">
+<script src="../appearance.js"></script>
+<link rel="stylesheet" href="../folio.css?v=2">
+<script defer src="../interaction.js?v=2"></script>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="shell"><header><a class="mark" href="../index.html">Jonathan L</a><nav aria-label="Portfolio"><a href="../index.html">Work</a><a aria-current="page" href="../ancs/index.html">ANCS</a><a href="../parallax/index.html">PARALLAX</a></nav><a class="gh" href="https://github.com/AshinaSan17">GitHub <span aria-hidden="true" class="right">↗</span></a></header>
+<div class="shell">
+<header>
+<a class="home" href="../index.html" aria-label="AIHARA · Jonathan L · Selected work"><svg class="signature" viewBox="-1 0 133.6 24" fill="none" aria-hidden="true" focusable="false"><path d="M29.45 2V22M41.65 2V22M55.65 2V22M41.65 12H55.65M92.85 22V2.85H98.85a5.3 5.3 0 0 1 0 10.6H92.85" stroke="currentColor" stroke-width="1.7" fill="none"/><path d="M-0.11 22L10.85 0.74L21.81 22L19.89 22L10.85 4.46L1.81 22ZM63.29 22L74.25 0.74L85.21 22L83.29 22L74.25 4.46L65.21 22ZM99.01 13.45L105.31 22L103.19 22L96.89 13.45ZM109.79 22L120.75 0.74L131.71 22L129.79 22L120.75 4.46L111.71 22Z" fill="currentColor"/><path d="M10 14.5H11.7V22H10Z" class="pin p1" fill="var(--accent)"/><path d="M73.4 14.5H75.1V22H73.4Z" class="pin p2" fill="var(--accent)"/><path d="M119.9 14.5H121.6V22H119.9Z" class="pin p3" fill="var(--accent)"/></svg></a>
+<nav aria-label="Portfolio"><a href="../index.html">Work</a><a href="../ancs/index.html" aria-current="page" data-destination="ancs">ANCS</a><a href="../parallax/index.html" data-destination="parallax">PARALLAX</a></nav>
+<div class="tools"><label class="appearance" hidden><span class="sr">Page colour</span><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="M10 2a8 8 0 0 0 0 16Z"/></svg><select id="look" aria-label="Page colour"><option value="obsidian">Obsidian</option><option value="titanium">Titanium</option><option value="porcelain">Porcelain</option></select><svg class="chev" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></label><a class="gh" href="https://github.com/AshinaSan17">GitHub <svg class="out" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+</header>
 <main id="main">
 <article class="feature ancs">
  <section class="intro">
   <p class="eyebrow">Photography &nbsp; / &nbsp; Field prototype</p>
-  <h1>ANCS</h1>
+  <h1 aria-label="ANCS"><svg class="product-name" viewBox="-1 0 97.58 24" role="img" aria-label="ANCS" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M29.45 2V22M44.45 2V22M71.23 5.2A9.6 9.6 0 1 0 71.23 18.8M94.13 5.8C92.13 3.2 89.63 2 86.73 2c-4 0-6.2 2.1-6.2 4.9 0 6.6 14.2 3.5 14.2 10.1 0 3-2.7 5-7 5-3.6 0-6.4-1.5-8.1-4.3"/><path fill="currentColor" d="M-0.11 22L10.85 0.74L21.81 22L19.89 22L10.85 4.46L1.81 22ZM28.6 2H30.72L45.3 22H43.18Z"/><path fill="var(--accent)" d="M10 14.5H11.7V22H10Z"/></svg></h1>
   <p class="subtitle">Astra Natural Colour Science</p>
   <p class="lead">What if the photograph stayed in view all the way from the first selection to the final export?</p>
-  <p class="hint">Move the slider to compare tones. Reset returns to the original drawing.</p>
+  <p class="hint">Move the brightness slider, then choose Original to compare the two views.</p>
  </section>
 
 <figure class="demo" aria-label="Interactive brightness illustration">
  <div class="stage"><img alt="An illustrated sailboat crossing a mountain lake at dawn" class="lake" src="../media/lake.webp" width="2088" height="1392"><p class="fallback" hidden>The illustration could not load. <a href="index.html">Reload it</a></p></div>
  <div class="controls photo" hidden><label for="exposure">Brightness <output id="level" for="exposure">0.0</output></label>
- <div class="rail"><svg viewBox="0 0 400 40" width="100%" height="40" preserveAspectRatio="none" aria-hidden="true"><path d="M10 6V34" stroke="#9BA1A5"/><path d="M15 14V26" stroke="#72777A"/><path d="M20 14V26" stroke="#72777A"/><path d="M25 14V26" stroke="#72777A"/><path d="M30 14V26" stroke="#72777A"/><path d="M35 10V30" stroke="#72777A"/><path d="M40 14V26" stroke="#72777A"/><path d="M45 14V26" stroke="#72777A"/><path d="M50 14V26" stroke="#72777A"/><path d="M55 14V26" stroke="#72777A"/><path d="M60 6V34" stroke="#9BA1A5"/><path d="M65 14V26" stroke="#72777A"/><path d="M70 14V26" stroke="#72777A"/><path d="M75 14V26" stroke="#72777A"/><path d="M80 14V26" stroke="#72777A"/><path d="M85 10V30" stroke="#72777A"/><path d="M90 14V26" stroke="#72777A"/><path d="M95 14V26" stroke="#72777A"/><path d="M100 14V26" stroke="#72777A"/><path d="M105 14V26" stroke="#72777A"/><path d="M110 6V34" stroke="#9BA1A5"/><path d="M115 14V26" stroke="#72777A"/><path d="M120 14V26" stroke="#72777A"/><path d="M125 14V26" stroke="#72777A"/><path d="M130 14V26" stroke="#72777A"/><path d="M135 10V30" stroke="#72777A"/><path d="M140 14V26" stroke="#72777A"/><path d="M145 14V26" stroke="#72777A"/><path d="M150 14V26" stroke="#72777A"/><path d="M155 14V26" stroke="#72777A"/><path d="M160 6V34" stroke="#9BA1A5"/><path d="M165 14V26" stroke="#72777A"/><path d="M170 14V26" stroke="#72777A"/><path d="M175 14V26" stroke="#72777A"/><path d="M180 14V26" stroke="#72777A"/><path d="M185 10V30" stroke="#72777A"/><path d="M190 14V26" stroke="#72777A"/><path d="M195 14V26" stroke="#72777A"/><path d="M200 14V26" stroke="#72777A"/><path d="M205 14V26" stroke="#72777A"/><path d="M210 6V34" stroke="#9BA1A5"/><path d="M215 14V26" stroke="#72777A"/><path d="M220 14V26" stroke="#72777A"/><path d="M225 14V26" stroke="#72777A"/><path d="M230 14V26" stroke="#72777A"/><path d="M235 10V30" stroke="#72777A"/><path d="M240 14V26" stroke="#72777A"/><path d="M245 14V26" stroke="#72777A"/><path d="M250 14V26" stroke="#72777A"/><path d="M255 14V26" stroke="#72777A"/><path d="M260 6V34" stroke="#9BA1A5"/><path d="M265 14V26" stroke="#72777A"/><path d="M270 14V26" stroke="#72777A"/><path d="M275 14V26" stroke="#72777A"/><path d="M280 14V26" stroke="#72777A"/><path d="M285 10V30" stroke="#72777A"/><path d="M290 14V26" stroke="#72777A"/><path d="M295 14V26" stroke="#72777A"/><path d="M300 14V26" stroke="#72777A"/><path d="M305 14V26" stroke="#72777A"/><path d="M310 6V34" stroke="#9BA1A5"/><path d="M315 14V26" stroke="#72777A"/><path d="M320 14V26" stroke="#72777A"/><path d="M325 14V26" stroke="#72777A"/><path d="M330 14V26" stroke="#72777A"/><path d="M335 10V30" stroke="#72777A"/><path d="M340 14V26" stroke="#72777A"/><path d="M345 14V26" stroke="#72777A"/><path d="M350 14V26" stroke="#72777A"/><path d="M355 14V26" stroke="#72777A"/><path d="M360 6V34" stroke="#9BA1A5"/><path d="M365 14V26" stroke="#72777A"/><path d="M370 14V26" stroke="#72777A"/><path d="M375 14V26" stroke="#72777A"/><path d="M380 14V26" stroke="#72777A"/><path d="M385 10V30" stroke="#72777A"/><path d="M390 14V26" stroke="#72777A"/></svg><input type="range" id="exposure" min="-10" max="10" step="1" value="0" aria-describedby="caption"></div>
+ <div class="rail"><svg viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6V34" class="major"/><path d="M10 15V25" class="minor"/><path d="M20 11V29" class="minor"/><path d="M30 15V25" class="minor"/><path d="M40 11V29" class="minor"/><path d="M50 6V34" class="major"/><path d="M60 11V29" class="minor"/><path d="M70 15V25" class="minor"/><path d="M80 11V29" class="minor"/><path d="M90 15V25" class="minor"/><path d="M100 6V34" class="major"/><path d="M110 15V25" class="minor"/><path d="M120 11V29" class="minor"/><path d="M130 15V25" class="minor"/><path d="M140 11V29" class="minor"/><path d="M150 6V34" class="major"/><path d="M160 11V29" class="minor"/><path d="M170 15V25" class="minor"/><path d="M180 11V29" class="minor"/><path d="M190 15V25" class="minor"/><path d="M200 6V34" class="major"/><path d="M210 15V25" class="minor"/><path d="M220 11V29" class="minor"/><path d="M230 15V25" class="minor"/><path d="M240 11V29" class="minor"/><path d="M250 6V34" class="major"/><path d="M260 11V29" class="minor"/><path d="M270 15V25" class="minor"/><path d="M280 11V29" class="minor"/><path d="M290 15V25" class="minor"/><path d="M300 6V34" class="major"/><path d="M310 15V25" class="minor"/><path d="M320 11V29" class="minor"/><path d="M330 15V25" class="minor"/><path d="M340 11V29" class="minor"/><path d="M350 6V34" class="major"/><path d="M360 11V29" class="minor"/><path d="M370 15V25" class="minor"/><path d="M380 11V29" class="minor"/><path d="M390 15V25" class="minor"/><path d="M400 6V34" class="major"/></svg><input type="range" id="exposure" min="-10" max="10" step="1" value="0" aria-describedby="caption"></div>
+ <button id="compare" type="button" aria-pressed="false" disabled>Original</button>
  <button id="reset" type="button">Reset</button></div>
- <figcaption id="caption">Illustration only. The slider changes the light in this drawing.</figcaption>
+ <figcaption id="caption">This study adjusts an illustration of a mountain lake.</figcaption>
  <noscript>The image is static when scripting is off.</noscript>
 </figure>
 </article>
@@ -38,6 +45,8 @@
  <section><h2>Still ahead</h2><p>Recovering a batch after a connection drops still needs field testing. This example illustrates a design choice. It does not run the RAW processor.</p></section>
 </div>
 <section class="by"><h2>Jonathan L</h2><p>I developed the concept, designed the product and directed the AI agents that wrote the code and fixed bugs.</p></section>
-<a class="next" href="../parallax/index.html"><span>Next project</span><strong>PARALLAX</strong><span aria-hidden="true">→</span></a></main>
-<footer><span>Jonathan L</span><span>Product design &amp; direction</span><a href="https://github.com/AshinaSan17">GitHub <span aria-hidden="true" class="right">↗</span></a></footer></div>
+<a class="next" data-destination="parallax" href="../parallax/index.html"><span>Next project</span><svg class="crest" viewBox="-3 0 54 48" fill="none" aria-hidden="true" focusable="false"><path d="M-1.16 42L18.5 3.8L38.16 42L34.56 42L18.5 10.8L2.44 42Z" fill="currentColor"/><path d="M29.5 3.8L49.16 42H45.56L29.5 10.8L27 15.65L25.2 12.16Z" fill="currentColor"/><path d="M16.9 29H20.1V42H16.9Z" fill="var(--accent)"/></svg><strong>PARALLAX</strong><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3.75 12H20M13 5l7 7-7 7"/></svg></a>
+</main>
+<footer><span>Jonathan L</span><span>Product design &amp; direction</span><a href="https://github.com/AshinaSan17">GitHub <svg class="out" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 16 16 4M5 4h11v11"/></svg></a></footer>
+</div>
 </body></html>
