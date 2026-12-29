@@ -1,40 +1,37 @@
-![AIHARA · Jonathan L · Statistics and Economics · Toronto · Available May through August 2027](assets/availability.svg)
+<a href="https://ashinasan17.github.io/AshinaSan17/"><img src="assets/aihara.svg" width="165" alt="AIHARA · Selected work"></a>
 
-I study statistics and economics. I’m looking for a four-month internship in Toronto from May through August 2027, with a focus on business analysis, operations or client service.
+I’m Jonathan. I make software and photographs.
 
-## [Product design](https://ashinasan17.github.io/AshinaSan17/)
+## [ANCS](https://ashinasan17.github.io/AshinaSan17/ancs/) & [PARALLAX](https://ashinasan17.github.io/AshinaSan17/parallax/)
 
-<a href="https://ashinasan17.github.io/AshinaSan17/ancs/"><img width="50%" src="docs/media/lake.webp" alt="ANCS · Adjust the light in an illustrated landscape"></a><a href="https://ashinasan17.github.io/AshinaSan17/parallax/"><img width="50%" src="assets/horizon.svg" alt="PARALLAX · Reschedule a photo walk"></a>
+<a href="https://ashinasan17.github.io/AshinaSan17/ancs/"><img width="50%" src="docs/media/lake.webp" alt="ANCS · Adjust the light on an illustrated mountain lake"></a><a href="https://ashinasan17.github.io/AshinaSan17/parallax/"><img width="50%" src="assets/horizon.svg" alt="PARALLAX · Move a photo walk on a circular calendar"></a>
 
-**[ANCS](https://ashinasan17.github.io/AshinaSan17/ancs/)** · A photography workflow for selecting, adjusting and exporting images. Try changing the light in a mountain landscape.
+**[ANCS](https://ashinasan17.github.io/AshinaSan17/ancs/) · Astra Natural Colour Science**<br>
+*The colour of being there.*
 
-**[PARALLAX](https://ashinasan17.github.io/AshinaSan17/parallax/)** · A weekly calendar for Mac. Move a photo walk to another day, extend it or undo the change.
+Late sunlight warms one cheek. The other catches a trace of blue from the sky. I want ANCS to preserve that gentle shift in colour, so the face I see when I open a RAW file is the one I remember.
 
-I designed both products and directed the AI agents that wrote the code and fixed bugs. The interactive studies use an original illustration and a sample schedule. Both applications are in private development.
+**[PARALLAX](https://ashinasan17.github.io/AshinaSan17/parallax/) · Life management for Mac**<br>
+*What does your ideal life look like on an ordinary Tuesday?*
 
-## Other work
+I’m designing PARALLAX to bring your calendar, tasks, notes, habits and long-term goals together. Imagine telling your own AI, “Keep the last hour of daylight free for photography.” It could suggest how to rearrange your week. You decide what moves.
 
-<img src="assets/pointer.svg" align="right" width="76" alt="A cloud and its pointer">
+I want the desktop itself to tell time. The sun traces an arc above the mountains, and a fine line marks the hour you kept for yourself.
 
-### [DotCursor](https://github.com/AshinaSan17/DotCursor)
-
-A small cloud changes expression as the pointer switches tasks. I designed the product and led development with AI agents handling implementation and bug fixes.
-
-[See the cursors in motion](https://github.com/AshinaSan17/DotCursor/blob/main/Docs/seasons.gif) · [Read the English guide](https://github.com/AshinaSan17/DotCursor/blob/main/Docs/English.md)
-
-<img src="assets/schools.svg" align="right" width="76" alt="School search map">
-
-### Beyond the Rankings
-
-How does a school compare with others serving similar families? On a team of seven, I designed the map, school cards and three-step search for an R Shiny app covering 4,147 Ontario elementary schools. I also made and presented the demo.
-
-<img src="assets/tracks.svg" align="right" width="76" alt="Two slopes pointing in opposite directions">
-
-### When the result changes sign
-
-Our team studied 66,046 Spotify tracks. Grouping duplicate recordings reversed the estimated relationship between audio distinctiveness and popularity. We treated the finding as fragile and drew no causal conclusions. I designed the research poster and presented our methods and diagnostics.
+Both apps are in private development. The demos let you [adjust the light on an illustrated lake](https://ashinasan17.github.io/AshinaSan17/ancs/) and [reschedule a photo walk](https://ashinasan17.github.io/AshinaSan17/parallax/).
 
 ---
 
-**Tools** · R (tidyverse, ggplot2), Excel and PowerPoint<br>
-**Languages** · English, Mandarin and Cantonese
+### [DotCursor](https://github.com/AshinaSan17/DotCursor)
+
+<a href="https://ashinasan17.github.io/AshinaSan17/dotcursor/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/dot.png"><img align="right" src="assets/dot.webp" width="78" alt="Dot switches between arrow, text and resize cursors"></picture></a>
+
+I also gave my cursor a pet cloud. Move into a text field and Dot reads an imaginary line, then blinks. At the edge of a window, Dot looks in the direction you can drag.
+
+**[Why did Dot shrink?](https://ashinasan17.github.io/AshinaSan17/dotcursor/)** Compare the old and new cursors and see how a test catches the difference.
+
+[Source](https://github.com/AshinaSan17/DotCursor) · [English guide](https://github.com/AshinaSan17/DotCursor/blob/main/Docs/English.md) · [macOS release](https://github.com/AshinaSan17/DotCursor/releases/tag/v2.2.0) · [Windows 11 preview](https://github.com/AshinaSan17/DotCursor/releases/tag/v2.2.0-win.1)
+
+---
+
+I design these tools and direct development. AI agents write the code and fix bugs.

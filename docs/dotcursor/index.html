@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-page="pointer" data-look="obsidian"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Why did Dot shrink? · DotCursor · Jonathan L</title>
+<meta name="description" content="Compare the same three cursors before and after a change in DotCursor. A design note by Jonathan L.">
+<meta name="author" content="Jonathan L">
+<link rel="icon" href="../media/mark.svg?v=2" type="image/svg+xml">
+<script src="../appearance.js"></script>
+<link rel="stylesheet" href="../folio.css?v=2">
+<link rel="stylesheet" href="dot.css">
+<script defer src="dot.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header>
+<a class="home" href="../index.html" aria-label="AIHARA · Jonathan L · Selected work"><svg class="signature" viewBox="-1 0 133.6 24" fill="none" aria-hidden="true" focusable="false"><path d="M29.45 2V22M41.65 2V22M55.65 2V22M41.65 12H55.65M92.85 22V2.85H98.85a5.3 5.3 0 0 1 0 10.6H92.85" stroke="currentColor" stroke-width="1.7" fill="none"/><path d="M-0.11 22L10.85 0.74L21.81 22L19.89 22L10.85 4.46L1.81 22ZM63.29 22L74.25 0.74L85.21 22L83.29 22L74.25 4.46L65.21 22ZM99.01 13.45L105.31 22L103.19 22L96.89 13.45ZM109.79 22L120.75 0.74L131.71 22L129.79 22L120.75 4.46L111.71 22Z" fill="currentColor"/><path d="M10 14.5H11.7V22H10Z" class="pin p1" fill="var(--accent)"/><path d="M73.4 14.5H75.1V22H73.4Z" class="pin p2" fill="var(--accent)"/><path d="M119.9 14.5H121.6V22H119.9Z" class="pin p3" fill="var(--accent)"/></svg></a>
+<nav aria-label="Portfolio"><a href="../index.html">Work</a><a href="./" aria-current="page" data-destination="pointer">DotCursor</a><a href="../ancs/index.html" data-destination="ancs">ANCS</a><a href="../parallax/index.html" data-destination="parallax">PARALLAX</a></nav>
+<div class="tools"><label class="appearance" hidden><span class="sr">Page colour</span><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="M10 2a8 8 0 0 0 0 16Z"/></svg><select id="look" aria-label="Page colour"><option value="obsidian">Obsidian</option><option value="titanium">Titanium</option><option value="porcelain">Porcelain</option></select><svg class="chev" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></label><a class="gh" href="https://github.com/AshinaSan17">GitHub <svg class="out" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+</header>
+<main id="main">
+<article>
+<div class="chapter">
+<div class="copy">
+<p class="eyebrow">DotCursor &nbsp; / &nbsp; Design note</p>
+<h1>Why did Dot shrink?</h1>
+<p>Dot is a small cloud that follows the pointer. As the pointer crossed into a text field, Dot would suddenly shrink.</p>
+<p>I wanted the same little cloud to follow you into the text field. A glance along the line and a blink on the way back were enough.</p>
+</div>
+<figure id="comparison" aria-label="Compare the cloud in two versions of DotCursor">
+<div class="switches" hidden>
+<div role="group" aria-label="Pointer type">
+<button type="button" data-role="arrow" aria-pressed="false">Arrow</button>
+<button type="button" data-role="text" aria-pressed="true">Text</button>
+<button type="button" data-role="resize" aria-pressed="false">Resize</button>
+</div>
+<button type="button" id="motion">Play</button>
+</div>
+<div class="pairing" data-view="arrow" hidden>
+<div class="specimen"><div class="viewport"><img src="before-arrow.webp" width="128" height="3072" alt=""></div><div class="legend"><span>Before</span><strong>100.0%</strong></div></div>
+<div class="specimen"><div class="viewport"><img src="after-arrow.webp" width="128" height="3072" alt=""></div><div class="legend"><span>After</span><strong>100.0%</strong></div></div>
+</div>
+<div class="pairing" data-view="text">
+<div class="specimen"><div class="viewport"><img src="before-text.webp" width="128" height="3072" alt=""></div><div class="legend"><span>Before</span><strong>43.8%</strong></div></div>
+<div class="specimen"><div class="viewport"><img src="after-text.webp" width="128" height="3072" alt=""></div><div class="legend"><span>After</span><strong>100.0%</strong></div></div>
+</div>
+<div class="pairing" data-view="resize" hidden>
+<div class="specimen"><div class="viewport"><img src="before-resize.webp" width="128" height="3072" alt=""></div><div class="legend"><span>Before</span><strong>52.3%</strong></div></div>
+<div class="specimen"><div class="viewport"><img src="after-resize.webp" width="128" height="3072" alt=""></div><div class="legend"><span>After</span><strong>99.9%</strong></div></div>
+</div>
+<figcaption><span id="observation" aria-live="polite" aria-atomic="true">Text cursor. Cloud area relative to the arrow in each version.</span></figcaption>
+<noscript>The stills above show the text cursor. Turn on JavaScript to switch cursors and play the motion.</noscript>
+</figure>
+</div>
+<section class="finding">
+<h2>Give the cloud room</h2>
+<div>
+<p>In the old text cursor, Dot covered less than half the area it did beside the arrow. The old layout drew the cloud at 1.25× beside the arrow and 0.89× beside the text cursor.</p>
+<p>Now the cloud keeps one scale. The layout moves Dot to make room for each symbol while keeping the click point in place.</p>
+<div class="links"><a class="textlink" href="https://github.com/AshinaSan17/DotCursor/blob/453a2d0088a27bb17f9ef1911f36ee7e1f1e35b8/Artwork/Render.swift#L517-L533">Layout</a><a class="textlink" href="https://github.com/AshinaSan17/DotCursor/blob/453a2d0088a27bb17f9ef1911f36ee7e1f1e35b8/Artwork/Render.swift#L669-L684">Drawing code</a></div>
+</div>
+</section>
+<section class="finding">
+<h2>Test the silhouette</h2>
+<div>
+<p>A tiny cloud still fits inside a full-size image. To catch that mistake, the test starts inside Dot and counts connected pixels in every frame. It also checks that the cloud stays clear of the image edges.</p>
+<div class="links"><a class="textlink" href="https://github.com/AshinaSan17/DotCursor/blob/453a2d0088a27bb17f9ef1911f36ee7e1f1e35b8/Tests/LibraryTests.swift#L93-L132">Read the test</a><a class="textlink" href="https://github.com/AshinaSan17/DotCursor/commit/453a2d0088a27bb17f9ef1911f36ee7e1f1e35b8">See the change</a></div>
+<details><summary>How the percentages were measured</summary>
+<p>These are the Breeze cursor frames from the public Windows preview. Each frame is 128 × 128 pixels. Starting inside the cloud, count adjoining pixels with an alpha value of at least 192 out of 255, moving up, down, left or right.</p>
+<p>Average the area over 24 frames. Divide by the average for the arrow from the same version and multiply by 100. The percentages are rounded to one decimal place. The Mac test uses its own rendering size and limits.</p>
+<div class="links"><a class="textlink" href="https://github.com/AshinaSan17/DotCursor/tree/914029742b7ffc7f9fbfda7b22d9f38b05972213/Windows/Assets">Earlier artwork</a><a class="textlink" href="https://github.com/AshinaSan17/DotCursor/tree/453a2d0088a27bb17f9ef1911f36ee7e1f1e35b8/Windows/Assets">Revised artwork</a></div>
+</details>
+</div>
+</section>
+<div class="credit"><p>I designed DotCursor and directed development. AI agents wrote the code and fixed bugs.</p><a class="textlink" href="https://github.com/AshinaSan17/DotCursor">DotCursor on GitHub ↗</a></div>
+</article>
+</main>
+<footer><span>Jonathan L</span><span>Product design &amp; direction</span><a href="https://github.com/AshinaSan17">GitHub <svg class="out" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 16 16 4M5 4h11v11"/></svg></a></footer>
+</div>
+</body></html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="240" viewBox="-0.2 0 132 24" fill="none" role="img" aria-labelledby="title">
+<title id="title">AIHARA</title>
+<style>:root{--ink:#272A29;--action:#4F6962}@media(prefers-color-scheme:dark){:root{--ink:#E5E5E5;--action:#9FBAC9}}</style>
+<path d="M29.45 2V22M41.65 2V22M55.65 2V22M41.65 12H55.65M92.85 22V2.85H98.85a5.3 5.3 0 0 1 0 10.6H92.85" stroke="var(--ink)" stroke-width="1.7" fill="none"/>
+<path d="M-0.11 22L10.85 0.74L21.81 22L19.89 22L10.85 4.46L1.81 22ZM63.29 22L74.25 0.74L85.21 22L83.29 22L74.25 4.46L65.21 22ZM99.01 13.45L105.31 22L103.19 22L96.89 13.45ZM109.79 22L120.75 0.74L131.71 22L129.79 22L120.75 4.46L111.71 22Z" fill="var(--ink)"/>
+<path d="M10 14.5H11.7V22H10Z" fill="var(--action)"/>
+<path d="M73.4 14.5H75.1V22H73.4Z" fill="var(--action)"/>
+<path d="M119.9 14.5H121.6V22H119.9Z" fill="var(--action)"/>
+</svg>
