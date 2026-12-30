@@ -4,7 +4,7 @@ I’m Jonathan. I make software and photographs.
 
 ## [ANCS](https://ashinasan17.github.io/AshinaSan17/ancs/) & [PARALLAX](https://ashinasan17.github.io/AshinaSan17/parallax/)
 
-<a href="https://ashinasan17.github.io/AshinaSan17/ancs/"><img width="50%" src="docs/media/lake.webp" alt="ANCS · Adjust the light on an illustrated mountain lake"></a><a href="https://ashinasan17.github.io/AshinaSan17/parallax/"><img width="50%" src="assets/horizon.svg" alt="PARALLAX · Move a photo walk on a circular calendar"></a>
+<a href="https://ashinasan17.github.io/AshinaSan17/ancs/"><img width="50%" src="assets/peak.svg" alt="ANCS · A mountain in front of the sun, drawn in fine lines"></a><a href="https://ashinasan17.github.io/AshinaSan17/parallax/"><img width="50%" src="assets/horizon.svg" alt="PARALLAX · Move a photo walk on a circular calendar"></a>
 
 **[ANCS](https://ashinasan17.github.io/AshinaSan17/ancs/) · Astra Natural Colour Science**<br>
 *The colour of being there.*

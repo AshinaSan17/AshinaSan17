@@ -1,0 +1,81 @@
+/* ANCS case study. Colours, type and spacing come from folio.css. */
+.peak{height:0;padding-bottom:44.262%;background:var(--base) url(art/peak-obsidian.svg) center/100% 100% no-repeat}
+[data-look="titanium"] .peak{background-image:url(art/peak-titanium.svg)}
+[data-look="porcelain"] .peak{background-image:url(art/peak-porcelain.svg)}
+.title,.try,.choice{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.28fr);gap:46px}
+.title{padding-block:46px}
+.title h1{margin:28px 0 12px}
+.title .lead{margin:0;max-width:30ch;font:400 1.625rem/1.38 var(--display);letter-spacing:.005em}
+.title .part{margin-top:20px;color:var(--muted)}
+.try,.choices{border-top:1px solid var(--line);padding-top:46px}
+.try h2,.choices>h2,.choice h3,.state h2{font:400 1.375rem/1.32 var(--display);letter-spacing:.02em}
+.try p,.choice p,.state p{color:var(--muted)}
+
+/* The picture and the app's dial. The needle holds still and the scale turns. */
+.play{display:grid;grid-template-columns:minmax(0,1fr) 148px;column-gap:20px;margin-block:28px 46px}
+.stage{overflow:hidden}
+.stage canvas{width:100%;height:100%;pointer-events:none;opacity:1}
+.stage canvas.off{opacity:0}
+.side{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px;min-height:0}
+.side label{font-size:.875rem;color:var(--muted)}
+.side button{width:100%}
+.keys{display:grid;gap:8px}
+.dial{position:relative;overflow:hidden;min-height:0;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.dial:active{cursor:grabbing}
+.dial svg{position:absolute;top:50%;left:0;width:148px;height:480px;margin-top:-240px;pointer-events:none;overflow:visible}
+.dial .ring,.dial .fine{fill:none;stroke:var(--muted)}
+.dial .half{fill:none;stroke:var(--muted);stroke-width:1.5}
+.dial .whole{fill:none;stroke:var(--text);stroke-width:2}
+.dial text{fill:var(--muted);font:.8125rem var(--body);text-anchor:middle}
+.dial .needle{fill:var(--accent)}
+#scale{transform-origin:314px 240px}
+.dial output{position:absolute;right:0;top:50%;width:64px;margin-top:-20px;text-align:center;font:400 1.5rem/1 var(--display);font-variant-numeric:tabular-nums;pointer-events:none}
+.dial output+span{position:absolute;right:0;top:50%;width:64px;margin-top:10px;text-align:center;font-size:.75rem;color:var(--muted);pointer-events:none}
+.dial input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+.dial:not([data-pulled]):has(input:focus-visible){outline:2px solid var(--accent);outline-offset:-2px}
+#compare[aria-pressed=true]{color:var(--base);background:var(--accent);border-color:var(--accent)}
+.play figcaption{grid-column:1/-1;min-height:2lh}
+@media(prefers-reduced-motion:no-preference){
+ .stage canvas,.dial text{transition:opacity 160ms linear}
+ .dial .settle{transition:transform 200ms cubic-bezier(.16,.84,.3,1)}
+}
+
+.choice{align-items:center;padding-block:28px}
+.choice:last-of-type{padding-bottom:46px}
+.choice h3{margin:0}
+.choice p{margin-top:12px;max-width:40ch}
+.plate{width:100%;height:auto;font-family:var(--body)}
+.note{font-size:.8125rem;color:var(--muted);margin-bottom:46px}
+.state{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:46px;border-top:1px solid var(--line);padding-block:46px}
+.state p{margin-top:12px}
+
+@media(max-width:1060px){.title,.try,.choice,.state{gap:28px}}
+@media(max-width:900px){
+ .title,.try,.choices,.state{padding-block:28px 0}
+ .title{padding-bottom:28px}
+ .title h1{margin:12px 0}
+ .state{padding-bottom:28px}
+ .play{margin-bottom:28px}
+ .note{margin-bottom:28px}
+}
+@media(max-width:720px){
+ .peak{padding-bottom:105.556%;background-image:url(art/peak-tall-obsidian.svg)}
+ [data-look="titanium"] .peak{background-image:url(art/peak-tall-titanium.svg)}
+ [data-look="porcelain"] .peak{background-image:url(art/peak-tall-porcelain.svg)}
+ .title,.try,.choice,.state{grid-template-columns:minmax(0,1fr)}
+ .title .lead{font-size:1.375rem}
+ .try{gap:12px}
+ .play{grid-template-columns:minmax(0,1fr);row-gap:12px;margin-top:20px}
+ .side{grid-template:"name dial" auto "keys dial" 1fr/minmax(0,1fr) 148px;gap:12px 20px;height:184px}
+ .side label{grid-area:name;font-size:1rem;color:var(--text)}
+ .keys{grid-area:keys;align-content:end}
+ .dial{grid-area:dial}
+ .choice{gap:20px;padding-block:20px 28px}
+ .choice .plate{order:-1}
+}
+@media(prefers-contrast:more){.dial .ring,.dial .fine,.dial .half{stroke:var(--text)}}
+@media(forced-colors:active){
+ .dial .ring,.dial .fine,.dial .half,.dial .whole{stroke:CanvasText}
+ .dial .needle{fill:Highlight}
+ .dial text{fill:CanvasText}
+}
