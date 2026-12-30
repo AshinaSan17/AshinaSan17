@@ -1,37 +1,35 @@
-<a href="https://ashinasan17.github.io/AshinaSan17/"><img src="assets/aihara.svg" width="165" alt="AIHARA · Selected work"></a>
+<p><a href="https://ashinasan17.github.io/AshinaSan17/ancs/"><picture><source media="(max-width: 767px)" srcset="assets/day/dawn-tall.svg"><img width="37.5%" src="assets/day/dawn.svg" alt="06:00, ANCS. The sun comes up behind a mountain while the last stars turn around its peak."></picture></a><a href="https://ashinasan17.github.io/AshinaSan17/dotcursor/"><picture><source media="(max-width: 767px)" srcset="assets/day/noon-tall.svg"><img width="25%" src="assets/day/noon.svg" alt="12:00, DotCursor. A small white cloud with two eyes rests on a peak under the midday sun."></picture></a><a href="https://ashinasan17.github.io/AshinaSan17/parallax/"><picture><source media="(max-width: 767px)" srcset="assets/day/dusk-tall.svg"><img width="37.5%" src="assets/day/dusk.svg" alt="18:00, PARALLAX. Two peaks, one near and one far, catch the last light before the stars return."></picture></a></p>
 
-I’m Jonathan. I make software and photographs.
+<sub>One day in one picture, 1,440 units wide, one for every minute. The sun leaves a ring every 20. Each mountain opens a project.</sub>
 
-## [ANCS](https://ashinasan17.github.io/AshinaSan17/ancs/) & [PARALLAX](https://ashinasan17.github.io/AshinaSan17/parallax/)
+## I’m Jonathan. I make software and photographs.
 
-<a href="https://ashinasan17.github.io/AshinaSan17/ancs/"><img width="50%" src="assets/peak.svg" alt="ANCS · A mountain in front of the sun, drawn in fine lines"></a><a href="https://ashinasan17.github.io/AshinaSan17/parallax/"><img width="50%" src="assets/horizon.svg" alt="PARALLAX · Four hills on the ruler of a day. The photo walk waits in the evening light"></a>
+I design these tools and direct development. AI agents write the code and fix bugs. ANCS and PARALLAX are in private development, so each has a small demo you can play with.
 
-**[ANCS](https://ashinasan17.github.io/AshinaSan17/ancs/) · Astra Natural Colour Science**<br>
-*The colour of being there.*
+<h3><a href="https://ashinasan17.github.io/AshinaSan17/ancs/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/day/ruler-ancs-dark.svg"><img width="100%" src="assets/day/ruler-ancs-light.svg" alt=""></picture><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/day/ancs-dark.svg"><img height="22" src="assets/day/ancs-light.svg" alt="ANCS"></picture></a></h3>
 
-Late sunlight warms one cheek. The other catches a trace of blue from the sky. I want ANCS to preserve that gentle shift in colour, so the face I see when I open a RAW file is the one I remember.
+**The colour of being there.** Astra Natural Colour Science, for photographs.
 
-**[PARALLAX](https://ashinasan17.github.io/AshinaSan17/parallax/) · Life management for Mac**<br>
-*What does your ideal life look like on an ordinary Tuesday?*
+Late sunlight warms one cheek. The other catches a trace of blue from the sky. I want ANCS to keep that gentle shift, so the face I see when I open a RAW file is the one I remember.
 
-I’m designing PARALLAX to bring your calendar, tasks, notes, habits and long-term goals together. Imagine telling your own AI, “Keep the last hour of daylight free for photography.” It could suggest how to rearrange your week. You decide what moves.
+[Adjust the light on a mountain lake →](https://ashinasan17.github.io/AshinaSan17/ancs/)
 
-I want the desktop itself to tell time. The sun traces an arc above the mountains, and a fine line marks the hour you kept for yourself.
+<h3><a href="https://ashinasan17.github.io/AshinaSan17/parallax/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/day/ruler-parallax-dark.svg"><img width="100%" src="assets/day/ruler-parallax-light.svg" alt=""></picture><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/day/parallax-dark.svg"><img height="22" src="assets/day/parallax-light.svg" alt="PARALLAX"></picture></a></h3>
 
-Both apps are in private development. The demos let you [adjust the light on an illustrated lake](https://ashinasan17.github.io/AshinaSan17/ancs/) and [drag a photo walk into the evening light](https://ashinasan17.github.io/AshinaSan17/parallax/).
+**What does your ideal life look like on an ordinary Tuesday?** Life management for Mac.
 
----
+I’m designing PARALLAX to hold your calendar, tasks, notes, habits and long-term goals. Imagine telling your own AI, “Keep the last hour of daylight free for photography.” It could suggest how to rearrange the week. You decide what moves.
 
-### [DotCursor](https://github.com/AshinaSan17/DotCursor)
+[Drag a photo walk into the evening light →](https://ashinasan17.github.io/AshinaSan17/parallax/)
 
-<a href="https://ashinasan17.github.io/AshinaSan17/dotcursor/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/dot.png"><img align="right" src="assets/dot.webp" width="78" alt="Dot switches between arrow, text and resize cursors"></picture></a>
+<h3><a href="https://github.com/AshinaSan17/DotCursor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/day/ruler-dotcursor-dark.svg"><img width="100%" src="assets/day/ruler-dotcursor-light.svg" alt=""></picture><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/day/dotcursor-dark.svg"><img height="22" src="assets/day/dotcursor-light.svg" alt="DotCursor"></picture></a></h3>
 
-I also gave my cursor a pet cloud. Move into a text field and Dot reads an imaginary line, then blinks. At the edge of a window, Dot looks in the direction you can drag.
+<a href="https://ashinasan17.github.io/AshinaSan17/dotcursor/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/dot.png"><img align="right" src="assets/dot.webp" width="96" alt="Dot switches between arrow, text and resize cursors"></picture></a>
 
-**[Why did Dot shrink?](https://ashinasan17.github.io/AshinaSan17/dotcursor/)** Compare the old and new cursors and see how a test catches the difference.
+**A pet cloud for your pointer.** Free for macOS, with a Windows 11 preview.
+
+Move into a text field and Dot reads an imaginary line, then blinks. At the edge of a window, Dot looks in the direction you can drag.
+
+[Why did Dot shrink? →](https://ashinasan17.github.io/AshinaSan17/dotcursor/)
 
 [Source](https://github.com/AshinaSan17/DotCursor) · [English guide](https://github.com/AshinaSan17/DotCursor/blob/main/Docs/English.md) · [macOS release](https://github.com/AshinaSan17/DotCursor/releases/tag/v2.2.0) · [Windows 11 preview](https://github.com/AshinaSan17/DotCursor/releases/tag/v2.2.0-win.1)
-
----
-
-I design these tools and direct development. AI agents write the code and fix bugs.
