@@ -1,0 +1,99 @@
+/* PARALLAX case study. Colours, type and spacing come from folio.css. */
+.horizon{position:relative;height:clamp(400px,44vw,560px);background:var(--base);overflow:hidden}
+.horizon>img,.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide{position:absolute;cursor:grab;touch-action:pan-y;border-radius:8px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.held .slide{cursor:grabbing}
+.scene text{font:.75rem var(--body);fill:var(--text)}
+.hours text{fill:var(--muted);font-size:.8125rem;text-anchor:middle;font-variant-numeric:tabular-nums}
+.ruler{fill:none;stroke:var(--muted);stroke-width:1}
+.needle{fill:none;stroke:var(--gold);stroke-width:1.5}
+.bead{fill:var(--gold)}
+.horizon{--gold:#c9ac82}
+[data-look="porcelain"] .horizon{--gold:#8a6433}
+.block rect{fill:var(--panel);stroke:var(--line)}
+.edge{fill:none;stroke-width:3}
+.edge.solid{stroke:var(--c1)}
+.edge.rest{stroke:var(--c2);stroke-dasharray:5 3}
+.edge.dots{stroke:var(--c3);stroke-dasharray:2 2.6}
+.edge.own{stroke:var(--gold)}
+.walk rect{stroke:var(--gold)}
+.walk.clash rect{stroke-dasharray:4 3}
+.grip{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.reach{fill:none}
+.rays{transform-origin:0 0}
+body{--sunlit:#e8c88f;--c1:#86aee0;--c2:#93b59a;--c3:#d79aa8;--c4:#9c93d8}
+[data-look="porcelain"] body{--sunlit:#b9822f;--c1:#2f5e95;--c2:#3f6b4c;--c3:#9c4b5e;--c4:#5a4f9c}
+@media(prefers-reduced-motion:no-preference){
+ .grip{animation:nudge 2.4s ease-in-out 1s 3}
+ .touched .grip{animation:none}
+ @keyframes nudge{50%{opacity:.15}}
+}
+.plan{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding-block:20px 12px}
+.plan h2{font:400 1.375rem/1.32 var(--display);letter-spacing:.02em}
+.plan output{display:block}
+#when{font:400 1.375rem/1.32 var(--display);font-variant-numeric:tabular-nums;color:var(--accent);min-width:9ch}
+#light{color:var(--muted);min-height:1lh}
+.keys{display:flex;gap:8px;margin-left:auto}
+.keys button{padding-inline:16px}
+.under{font-size:.8125rem;color:var(--muted);padding-bottom:46px;border-bottom:1px solid var(--line);max-width:none}
+
+.title,.choice{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.28fr);gap:46px}
+.title{padding-block:46px}
+.title h1{margin:28px 0 12px}
+.title .product-name{height:auto;width:100%;max-width:424px}
+.title .lead{margin:0;max-width:30ch;font:400 1.625rem/1.38 var(--display);letter-spacing:.005em}
+.title .part{margin-top:20px;color:var(--muted)}
+.choices,.rooms{border-top:1px solid var(--line);padding-top:46px}
+.choices>h2,.choice h3,.rooms h2,.rooms h3,.state h2{font:400 1.375rem/1.32 var(--display);letter-spacing:.02em}
+.choice p,.rooms p,.state p{color:var(--muted)}
+.choice{align-items:center;padding-block:28px}
+.choice:last-of-type{padding-bottom:46px}
+.choice h3,.rooms h3{margin:0}
+.rooms h3{color:var(--text)}
+.choice p{margin-top:12px;max-width:40ch}
+.plate{width:100%;height:auto;font-family:var(--body)}
+.plate text{fill:var(--muted);font-size:14px}
+.plate .big{fill:var(--text);font:400 17px var(--display)}
+.plate .it{font:italic 300 20px var(--display)}
+.note{font-size:.8125rem;color:var(--muted);margin-bottom:46px;max-width:none}
+
+/* Real screens, shown whole. */
+.rooms>p{margin:12px 0 28px}
+.rooms figure{margin-bottom:46px}
+.rooms img{width:100%;height:auto;border-radius:8px}
+.rooms figcaption{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.28fr);gap:8px 46px;margin-top:20px;font-size:1rem}
+.rooms figcaption p{max-width:55ch}
+.rooms .paper{display:none}
+[data-look="porcelain"] .rooms .paper{display:block}
+[data-look="porcelain"] .rooms .paper+img{display:none}
+.state{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:46px;border-top:1px solid var(--line);padding-block:46px}
+.state p{margin-top:12px}
+
+@media(max-width:1060px){.title,.choice,.state{gap:28px}.rooms figcaption{column-gap:28px}}
+@media(max-width:900px){
+ .title,.choices,.rooms,.state{padding-block:28px 0}
+ .title{padding-bottom:28px}
+ .title h1{margin:12px 0}
+ .state{padding-bottom:28px}
+ .under{padding-bottom:28px}
+ .note{margin-bottom:28px}
+ .rooms figure{margin-bottom:28px}
+}
+@media(max-width:720px){
+ .horizon{height:clamp(400px,112vw,520px);margin-inline:-20px}
+ .plan{display:grid;gap:4px}
+ .keys{margin:12px 0 0;display:grid;grid-template-columns:repeat(4,1fr)}
+ .keys button{padding-inline:4px}
+ .title,.choice,.state,.rooms figcaption{grid-template-columns:minmax(0,1fr)}
+ .title .lead{font-size:1.375rem}
+ .choice{gap:20px;padding-block:20px 28px}
+ .choice .plate{order:-1}
+ .plate text{font-size:19px}
+ .plate .big{font-size:23px}
+ .plate .it{font-size:25px}
+}
+@media(prefers-contrast:more){.block rect,.ruler{stroke:var(--text)}}
+@media(forced-colors:active){
+ .scene text,.plate text{fill:CanvasText}
+ .walk rect,.needle{stroke:Highlight}
+}

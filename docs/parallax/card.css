@@ -1,0 +1,5 @@
+/* The PARALLAX picture on the work page. */
+.study .dusk{overflow:hidden}
+.study .dusk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+@media(max-width:720px){.study .dusk img{position:static;height:auto;aspect-ratio:3/2}}
+@container folio (width < 35rem){.study .dusk img{position:static;height:auto;aspect-ratio:3/2}}
